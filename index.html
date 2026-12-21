@@ -1,576 +1,595 @@
 <!DOCTYPE html>
-
-<html class="dark" lang="en">
+<html lang="en">
 
 <head>
     <meta charset="utf-8" />
-    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;600&amp;family=Space+Grotesk:wght@500;700&amp;display=swap"
-        rel="stylesheet" />
-    <link
-        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
-        rel="stylesheet" />
-    <link
-        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
-        rel="stylesheet" />
-    <script id="tailwind-config">
-        tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    "colors": {
-                        "primary-container": "#d4af37",
-                        "surface-container-lowest": "#110e07",
-                        "outline-variant": "#4d4635",
-                        "primary-fixed": "#ffe088",
-                        "tertiary-container": "#b2b3b3",
-                        "on-tertiary-fixed-variant": "#454747",
-                        "on-tertiary": "#2f3131",
-                        "on-primary": "#3c2f00",
-                        "surface-container": "#231f17",
-                        "surface-dim": "#16130b",
-                        "secondary-fixed-dim": "#c8c6c5",
-                        "secondary": "#c8c6c5",
-                        "background": "#16130b",
-                        "error-container": "#93000a",
-                        "inverse-on-surface": "#343027",
-                        "inverse-primary": "#735c00",
-                        "tertiary-fixed-dim": "#c6c6c7",
-                        "inverse-surface": "#eae1d4",
-                        "on-primary-fixed-variant": "#574500",
-                        "surface-variant": "#38342b",
-                        "on-background": "#eae1d4",
-                        "secondary-fixed": "#e5e2e1",
-                        "surface": "#16130b",
-                        "secondary-container": "#474746",
-                        "on-secondary-fixed": "#1c1b1b",
-                        "on-tertiary-fixed": "#1a1c1c",
-                        "surface-tint": "#e9c349",
-                        "primary-fixed-dim": "#e9c349",
-                        "error": "#ffb4ab",
-                        "tertiary": "#cecece",
-                        "on-secondary-fixed-variant": "#474746",
-                        "on-secondary-container": "#b7b5b4",
-                        "on-tertiary-container": "#434546",
-                        "on-secondary": "#313030",
-                        "surface-bright": "#3d392f",
-                        "on-error": "#690005",
-                        "on-surface": "#eae1d4",
-                        "primary": "#f2ca50",
-                        "surface-container-high": "#2d2a21",
-                        "on-error-container": "#ffdad6",
-                        "surface-container-low": "#1f1b13",
-                        "tertiary-fixed": "#e2e2e2",
-                        "outline": "#99907c",
-                        "on-primary-container": "#554300",
-                        "on-surface-variant": "#d0c5af",
-                        "on-primary-fixed": "#241a00",
-                        "surface-container-highest": "#38342b"
-                    },
-                    "borderRadius": {
-                        "DEFAULT": "0.125rem",
-                        "lg": "0.25rem",
-                        "xl": "0.5rem",
-                        "full": "0.75rem"
-                    },
-                    "spacing": {
-                        "base": "8px",
-                        "container-max": "1440px",
-                        "xs": "4px",
-                        "sm": "12px",
-                        "xl": "80px",
-                        "gutter": "24px",
-                        "md": "24px",
-                        "lg": "48px"
-                    },
-                    "fontFamily": {
-                        "h2": ["Manrope"],
-                        "label-caps": ["Inter"],
-                        "h3": ["Manrope"],
-                        "body-lg": ["Inter"],
-                        "body-md": ["Inter"],
-                        "h1": ["Manrope"],
-                        "manrope": ["Manrope"]
-                    },
-                    "fontSize": {
-                        "h2": ["32px", { "lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600" }],
-                        "label-caps": ["12px", { "lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "600" }],
-                        "h3": ["24px", { "lineHeight": "1.4", "letterSpacing": "0", "fontWeight": "600" }],
-                        "body-lg": ["18px", { "lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400" }],
-                        "body-md": ["16px", { "lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400" }],
-                        "h1": ["48px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }]
-                    }
-                },
-            },
-        }
-    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DriveNow — Premium Car Rentals in Dubai</title>
+    <meta name="description"
+        content="Rent premium and performance cars across the UAE. Choose your car, set your pick-up and return, and book in under 60 seconds." />
+    <meta name="theme-color" content="#0f172a" />
+    <link rel="icon"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23dc2626'/%3E%3Cpath d='M9 22V10h6a6 6 0 0 1 0 12z' fill='none' stroke='white' stroke-width='3' stroke-linejoin='round'/%3E%3C/svg%3E" />
 
-    <title>DriveNow - Premium Car Rentals in Dubai</title>
-    <link href="css/style.css" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&amp;display=swap" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
 </head>
 
-<body class="bg-background text-on-background font-body-md overflow-x-hidden">
-    <!-- TopNavBar -->
-    <header
-        class="fixed top-0 w-full z-50 flex justify-between items-center px-8 py-4 bg-transparent backdrop-blur-md border-b border-white/10">
-        <div class="flex items-center gap-12">
-            <a class="text-2xl font-black text-white tracking-tighter" href="#">DriveNow</a>
-            <nav class="hidden md:flex items-center gap-8">
-                <a class="font-manrope text-sm tracking-widest uppercase text-[#D4AF37] border-b-2 border-[#D4AF37] pb-1 hover:text-white transition-colors duration-300"
-                    href="#">Fleet</a>
-                <a class="font-manrope text-sm tracking-widest uppercase text-white/80 hover:text-white transition-colors duration-300"
-                    href="#">Services</a>
-                <a class="font-manrope text-sm tracking-widest uppercase text-white/80 hover:text-white transition-colors duration-300"
-                    href="#">Locations</a>
-                <a class="font-manrope text-sm tracking-widest uppercase text-white/80 hover:text-white transition-colors duration-300"
-                    href="#">Membership</a>
+<body>
+    <!-- Icon sprite (Lucide, ISC licence) -->
+    <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+        <symbol id="i-map-pin" viewBox="0 0 24 24">
+            <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+            <circle cx="12" cy="10" r="3" />
+        </symbol>
+        <symbol id="i-flag" viewBox="0 0 24 24">
+            <path d="M4 22V4a1 1 0 0 1 .4-.8A6 6 0 0 1 8 2c3 0 5 2 7.333 2q2 0 3.067-.8A1 1 0 0 1 20 4v10a1 1 0 0 1-.4.8A6 6 0 0 1 16 16c-3 0-5-2-8-2a6 6 0 0 0-4 1.528" />
+        </symbol>
+        <symbol id="i-calendar" viewBox="0 0 24 24">
+            <path d="M8 2v3" /><path d="M16 2v3" />
+            <rect width="18" height="18" x="3" y="4" rx="2" />
+            <path d="M3 9h18" />
+        </symbol>
+        <symbol id="i-arrow-right" viewBox="0 0 24 24">
+            <path d="M5 12h14" /><path d="m12 5 7 7-7 7" />
+        </symbol>
+        <symbol id="i-arrow-left-right" viewBox="0 0 24 24">
+            <path d="M8 3 4 7l4 4" /><path d="M4 7h16" /><path d="m16 21 4-4-4-4" /><path d="M20 17H4" />
+        </symbol>
+        <symbol id="i-arrow-up-down" viewBox="0 0 24 24">
+            <path d="m21 16-4 4-4-4" /><path d="M17 20V4" /><path d="m3 8 4-4 4 4" /><path d="M7 4v16" />
+        </symbol>
+        <symbol id="i-menu" viewBox="0 0 24 24">
+            <path d="M4 5h16" /><path d="M4 12h16" /><path d="M4 19h16" />
+        </symbol>
+        <symbol id="i-x" viewBox="0 0 24 24">
+            <path d="M18 6 6 18" /><path d="m6 6 12 12" />
+        </symbol>
+        <symbol id="i-check" viewBox="0 0 24 24">
+            <path d="M20 6 9 17l-5-5" />
+        </symbol>
+        <symbol id="i-star" viewBox="0 0 24 24">
+            <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" />
+        </symbol>
+        <symbol id="i-phone" viewBox="0 0 24 24">
+            <path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" />
+        </symbol>
+        <symbol id="i-alert" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="10" /><line x1="12" x2="12" y1="8" y2="12" /><line x1="12" x2="12.01" y1="16" y2="16" />
+        </symbol>
+        <symbol id="i-clock" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="10" /><path d="M12 6v6l4 2" />
+        </symbol>
+        <symbol id="i-headset" viewBox="0 0 24 24">
+            <path d="M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2z" />
+            <path d="M21 16v2a4 4 0 0 1-4 4h-5" />
+        </symbol>
+        <symbol id="i-truck" viewBox="0 0 24 24">
+            <path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2" /><path d="M15 18H9" />
+            <path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14" />
+            <circle cx="17" cy="18" r="2" /><circle cx="7" cy="18" r="2" />
+        </symbol>
+        <symbol id="i-car" viewBox="0 0 24 24">
+            <path d="m21 8-2 2-1.5-3.7A2 2 0 0 0 15.646 5H8.4a2 2 0 0 0-1.903 1.257L5 10 3 8" />
+            <path d="M7 14h.01" /><path d="M17 14h.01" />
+            <rect width="18" height="8" x="3" y="10" rx="2" />
+            <path d="M5 18v2" /><path d="M19 18v2" />
+        </symbol>
+    </svg>
+
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <!-- Header -->
+    <header class="site-header on-dark" id="top">
+        <div class="container site-header__bar">
+            <a class="brand" href="#top" aria-label="DriveNow, back to top">
+                <span class="brand__mark" aria-hidden="true"><svg class="icon"><use href="#i-car" /></svg></span>
+                DriveNow
+            </a>
+
+            <nav class="primary-nav" aria-label="Main">
+                <ul class="primary-nav__list" role="list">
+                    <li><a class="primary-nav__link" href="#fleet">Fleet</a></li>
+                    <li><a class="primary-nav__link" href="#how-it-works">How it works</a></li>
+                    <li><a class="primary-nav__link" href="#membership">Membership</a></li>
+                    <li><a class="primary-nav__link" href="#reviews">Reviews</a></li>
+                    <li><a class="primary-nav__link" href="#contact">Contact</a></li>
+                </ul>
             </nav>
-        </div>
-        <button
-            class="bg-[#D4AF37] text-black font-manrope text-sm tracking-widest uppercase px-6 py-2 rounded-full font-bold scale-95 active:scale-90 transition-transform">Book
-            Now</button>
-    </header>
-    <!-- Hero Section -->
-    <section class="relative h-screen w-full flex items-center justify-center overflow-hidden">
-        <div class="absolute inset-0 z-0">
-            <img class="w-full h-full object-cover opacity-60"
-                data-alt="luxury sports car parked in front of futuristic dubai skyline at sunset with dramatic purple and orange lighting"
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCt8tC5id5OJQUSHTtqNHf9D8ZYLuyjR90usVNuoW-YaNii9bYq_ha2BevcCQKwlU9MYbaln2MS_gTlzGkLxch0fM-ovQZetzat-VZFLSU_wflCQZJVCHqPBT0aLHzZJ4KCQ74BYmXySdk-KDv4pIo3Ud0ipkz7SDBOlZuze2xiU88sEZeeTLFsUqRFcuSnoUrLgs-pZb2g-xKw4209pf0BYKsJWuj3BiE-U7f2-CCGIb4fWoeAqPPXW_6_wjMqx848wmaN5TSnffY" />
-            <div class="absolute inset-0 bg-gradient-to-b from-transparent via-background/20 to-background"></div>
-        </div>
-        <div class="relative z-10 container mx-auto px- gutter text-center mt-20">
-            <h1 class="font-h1 text-h1 text-white mb-6 max-w-4xl mx-auto">Rent Premium Cars in Seconds</h1>
-            <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto mb-12">Experience unparalleled
-                luxury and speed. Book your elite ride in under 60 seconds.</p>
-            <!-- Booking Widget -->
-            <div
-                class="glass-card max-w-5xl mx-auto p-8 rounded-xl flex flex-wrap md:flex-nowrap items-end gap-6 shadow-2xl">
-                <div class="flex-1 min-w-[200px] text-left">
-                    <label class="font-label-caps text-label-caps text-on-surface-variant block mb-2">PICKUP
-                        LOCATION</label>
-                    <div class="relative">
-                        <span
-                            class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-primary-container">location_on</span>
-                        <input
-                            class="w-full bg-surface-container-lowest border-outline-variant rounded-lg pl-10 text-white focus:border-primary-container focus:ring-1 focus:ring-primary-container"
-                            placeholder="Dubai Marina, UAE" type="text" />
-                    </div>
-                </div>
-                <div class="flex-1 min-w-[200px] text-left">
-                    <label class="font-label-caps text-label-caps text-on-surface-variant block mb-2">DROP-OFF</label>
-                    <div class="relative">
-                        <span
-                            class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-primary-container">near_me</span>
-                        <input
-                            class="w-full bg-surface-container-lowest border-outline-variant rounded-lg pl-10 text-white focus:border-primary-container focus:ring-1 focus:ring-primary-container"
-                            placeholder="DXB Airport" type="text" />
-                    </div>
-                </div>
-                <div class="flex-1 min-w-[200px] text-left">
-                    <label class="font-label-caps text-label-caps text-on-surface-variant block mb-2">DATE &amp;
-                        TIME</label>
-                    <div class="relative">
-                        <span
-                            class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-primary-container">calendar_today</span>
-                        <input
-                            class="w-full bg-surface-container-lowest border-outline-variant rounded-lg pl-10 text-white focus:border-primary-container focus:ring-1 focus:ring-primary-container"
-                            type="datetime-local" />
-                    </div>
-                </div>
-                <button
-                    class="bg-gold text-black h-[42px] px-8 rounded-lg font-bold font-manrope tracking-tight hover:brightness-110 transition-all flex items-center gap-2 whitespace-nowrap">
-                    Find Your Car
-                    <span class="material-symbols-outlined">arrow_forward</span>
+
+            <div class="site-header__actions">
+                <a class="header-phone" href="tel:+97145551234">
+                    <svg class="icon icon--sm" aria-hidden="true"><use href="#i-phone" /></svg>
+                    <span class="header-phone__text">+971 4 555 1234</span>
+                    <span class="visually-hidden">Call DriveNow</span>
+                </a>
+                <a class="btn btn--primary btn--sm" href="#book" data-goto-booking>Book a car</a>
+                <button class="btn btn--ghost btn--icon menu-toggle" type="button" aria-expanded="false"
+                    aria-controls="mobile-nav" data-menu-toggle>
+                    <svg class="icon" aria-hidden="true" data-menu-icon><use href="#i-menu" /></svg>
+                    <span class="visually-hidden">Menu</span>
                 </button>
             </div>
         </div>
-    </section>
-    <!-- Fleet Section -->
-    <section class="py-xl container mx-auto px-gutter">
-        <div class="flex justify-between items-end mb-12">
-            <div>
-                <h2 class="font-h1 text-h1 text-white mb-2">The Elite Fleet</h2>
-                <p class="font-body-md text-on-surface-variant">Curated performance vehicles for the discerning driver.
-                </p>
-            </div>
-            <div class="flex gap-4">
-                <button
-                    class="px-6 py-2 rounded-full border border-primary-container text-primary-container font-label-caps hover:bg-primary-container hover:text-black transition-all">LUXURY</button>
-                <button
-                    class="px-6 py-2 rounded-full border border-outline-variant text-white font-label-caps hover:border-white transition-all">ELECTRIC</button>
-                <button
-                    class="px-6 py-2 rounded-full border border-outline-variant text-white font-label-caps hover:border-white transition-all">PERFORMANCE</button>
-            </div>
-        </div>
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
-            <!-- Card 1 -->
-            <div class="glass-card rounded-xl overflow-hidden group">
-                <div class="relative h-64 overflow-hidden">
-                    <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
-                        data-alt="red ferrari roma side profile in high-end showroom with cinematic soft box lighting"
-                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCNigo-g45IYYDHgFVJiDE0f7NUKpwAH5ZpH8pVrOWhadwEfTU-JsrI-5J3UeezrnDMRiGrZp5uAC1Icp-bJrjLdOBlxSCvxH8txdntXr0dnM7hy_yAYpzFLh7gz-xRoh4ixyXKAmOQh65bL7LiupvFC3pI2yQQ5Q114RuhjW2WsPy4_0sEROL8gTE64q5tgMOUqvUe6hxv7skgdPGEEQohZuz8hjBEyE1w6oFsx7SIr583hTzPct5sBH7nbWaM2v8NVcvcH6Wa_Is" />
-                    <div class="absolute top-4 right-4 bg-white text-black px-3 py-1 rounded-full font-label-caps">IN
-                        STOCK</div>
-                </div>
-                <div class="p-6">
-                    <div class="flex justify-between items-start mb-4">
-                        <div>
-                            <h3 class="font-h3 text-h3 text-white">Ferrari Roma</h3>
-                            <p class="text-on-surface-variant font-body-md">V8 Turbo Performance</p>
-                        </div>
-                        <div class="text-right">
-                            <span class="text-primary-container font-technical text-2xl font-bold">$499</span>
-                            <span class="text-on-surface-variant text-xs block">/ DAY</span>
-                        </div>
-                    </div>
-                    <div class="grid grid-cols-3 gap-2 py-4 border-y border-white/10 mb-6">
-                        <div class="text-center">
-                            <span
-                                class="material-symbols-outlined text-primary-container block mb-1">airline_seat_recline_extra</span>
-                            <span class="text-xs font-technical text-white">2 SEATS</span>
-                        </div>
-                        <div class="text-center">
-                            <span
-                                class="material-symbols-outlined text-primary-container block mb-1">settings_input_component</span>
-                            <span class="text-xs font-technical text-white">AUTO</span>
-                        </div>
-                        <div class="text-center">
-                            <span class="material-symbols-outlined text-primary-container block mb-1">speed</span>
-                            <span class="text-xs font-technical text-white">320 KM/H</span>
-                        </div>
-                    </div>
-                    <button
-                        class="w-full border border-gold text-gold py-3 rounded-lg font-bold font-manrope hover:bg-gold hover:text-black transition-all">SELECT
-                        VEHICLE</button>
-                </div>
-            </div>
-            <!-- Card 2 -->
-            <div class="glass-card rounded-xl overflow-hidden group">
-                <div class="relative h-64 overflow-hidden">
-                    <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
-                        data-alt="silver porsche 911 carrera modern sports car on a dark highway at night with blue ambient glow"
-                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdxs9qRcBjxzOcUDkq0hJbjTv7vRbVKFiW5zIzciAkSmjITCbd53V2lpMKXgFV-j2jkrcWNlUZjyh-2VxlXGU_wv0mCTTwWKjkJa_xPR40bnFlk9SYCYCvW8oAEtIVuXftszYxomT64hjJfWBuo1fhu8zbWKM3Wl4bHiZyYGM2W4XSnK9nTk1an_zoxIn8Wfom0Oa0pOhKqSLJAxq_mub22AeBZIF5cs4N7gm1XjgUsrKQNoLE5I-WgqKJFqJqpffFLyNpThAL098" />
-                    <div class="absolute top-4 right-4 bg-white text-black px-3 py-1 rounded-full font-label-caps">BEST
-                        SELLER</div>
-                </div>
-                <div class="p-6">
-                    <div class="flex justify-between items-start mb-4">
-                        <div>
-                            <h3 class="font-h3 text-h3 text-white">Porsche 911</h3>
-                            <p class="text-on-surface-variant font-body-md">Precision Engineering</p>
-                        </div>
-                        <div class="text-right">
-                            <span class="text-primary-container font-technical text-2xl font-bold">$389</span>
-                            <span class="text-on-surface-variant text-xs block">/ DAY</span>
-                        </div>
-                    </div>
-                    <div class="grid grid-cols-3 gap-2 py-4 border-y border-white/10 mb-6">
-                        <div class="text-center">
-                            <span
-                                class="material-symbols-outlined text-primary-container block mb-1">airline_seat_recline_extra</span>
-                            <span class="text-xs font-technical text-white">2+2 SEATS</span>
-                        </div>
-                        <div class="text-center">
-                            <span
-                                class="material-symbols-outlined text-primary-container block mb-1">settings_input_component</span>
-                            <span class="text-xs font-technical text-white">PDK</span>
-                        </div>
-                        <div class="text-center">
-                            <span class="material-symbols-outlined text-primary-container block mb-1">bolt</span>
-                            <span class="text-xs font-technical text-white">450 HP</span>
-                        </div>
-                    </div>
-                    <button
-                        class="w-full border border-gold text-gold py-3 rounded-lg font-bold font-manrope hover:bg-gold hover:text-black transition-all">SELECT
-                        VEHICLE</button>
-                </div>
-            </div>
-            <!-- Card 3 -->
-            <div class="glass-card rounded-xl overflow-hidden group border border-primary-container/30">
-                <div class="relative h-64 overflow-hidden">
-                    <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
-                        data-alt="white lamborghini huracan sto on a mountain road with dramatic low angle perspective"
-                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCal72oQmjAFBcOqq3Sq51fzJ0TT37GbsVEZa4BwxoYP1goCJRgcwqbNqgYW7ma2EHslwzql1Dq1dmNpomwGscqRMj2yrouKGwAYJsDkrfIoJg9LzXJCO5CCiZSPoP22TDO087VTKBYfc0UXZF9Gs1cHK6k4wf5VSm2O7JU6hAr7n84JePgwKnbYcHh-iSGX2NkQbY0na3fOORhO0oV45Z93hJc4_vIMY5ynLIihGLz2dMHwfnvJ4_7WlmqRpScFeIWQRwQ1wmHPXg" />
-                    <div
-                        class="absolute top-4 right-4 bg-primary-container text-black px-3 py-1 rounded-full font-label-caps">
-                        EVO MODEL</div>
-                </div>
-                <div class="p-6">
-                    <div class="flex justify-between items-start mb-4">
-                        <div>
-                            <h3 class="font-h3 text-h3 text-white">Huracan STO</h3>
-                            <p class="text-on-surface-variant font-body-md">Pure V10 Soul</p>
-                        </div>
-                        <div class="text-right">
-                            <span class="text-primary-container font-technical text-2xl font-bold">$750</span>
-                            <span class="text-on-surface-variant text-xs block">/ DAY</span>
-                        </div>
-                    </div>
-                    <div class="grid grid-cols-3 gap-2 py-4 border-y border-white/10 mb-6">
-                        <div class="text-center">
-                            <span
-                                class="material-symbols-outlined text-primary-container block mb-1">airline_seat_recline_extra</span>
-                            <span class="text-xs font-technical text-white">2 SEATS</span>
-                        </div>
-                        <div class="text-center">
-                            <span
-                                class="material-symbols-outlined text-primary-container block mb-1">settings_input_component</span>
-                            <span class="text-xs font-technical text-white">AUTO</span>
-                        </div>
-                        <div class="text-center">
-                            <span
-                                class="material-symbols-outlined text-primary-container block mb-1">rocket_launch</span>
-                            <span class="text-xs font-technical text-white">0-100 3.0S</span>
-                        </div>
-                    </div>
-                    <button
-                        class="w-full bg-gold text-black py-3 rounded-lg font-bold font-manrope hover:brightness-110 transition-all">SELECT
-                        VEHICLE</button>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- How It Works -->
-    <section class="py-xl bg-surface-container-low">
-        <div class="container mx-auto px-gutter text-center">
-            <h2 class="font-h1 text-h1 text-white mb-16">The DriveNow Experience</h2>
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
-                <div class="flex flex-col items-center">
-                    <div
-                        class="w-20 h-20 rounded-2xl glass-card flex items-center justify-center mb-6 border-primary-container/20 border">
-                        <span class="material-symbols-outlined text-primary-container text-4xl">search</span>
-                    </div>
-                    <h3 class="text-h3 font-h3 text-white mb-4">1. Search Car</h3>
-                    <p class="text-on-surface-variant font-body-md">Browse our curated collection of elite performance
-                        vehicles.</p>
-                </div>
-                <div class="flex flex-col items-center">
-                    <div
-                        class="w-20 h-20 rounded-2xl glass-card flex items-center justify-center mb-6 border-primary-container/20 border">
-                        <span class="material-symbols-outlined text-primary-container text-4xl">contactless</span>
-                    </div>
-                    <h3 class="text-h3 font-h3 text-white mb-4">2. Book Instantly</h3>
-                    <p class="text-on-surface-variant font-body-md">Secure your reservation in seconds with our
-                        streamlined digital process.</p>
-                </div>
-                <div class="flex flex-col items-center">
-                    <div
-                        class="w-20 h-20 rounded-2xl glass-card flex items-center justify-center mb-6 border-primary-container/20 border">
-                        <span class="material-symbols-outlined text-primary-container text-4xl">key</span>
-                    </div>
-                    <h3 class="text-h3 font-h3 text-white mb-4">3. Drive &amp; Enjoy</h3>
-                    <p class="text-on-surface-variant font-body-md">Experience the thrill of the open road with
-                        white-glove delivery.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- Pricing Section -->
-    <section class="py-xl container mx-auto px-gutter">
-        <div class="text-center mb-16">
-            <h2 class="font-h1 text-h1 text-white mb-4">Exclusive Membership</h2>
-            <p class="font-body-md text-on-surface-variant">Choose the tier that fuels your lifestyle.</p>
-        </div>
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
-            <!-- Daily -->
-            <div class="glass-card p-8 rounded-xl border border-white/5 h-fit">
-                <h4 class="font-label-caps text-label-caps text-on-surface-variant mb-4 uppercase">Daily Access</h4>
-                <div class="mb-8">
-                    <span class="text-4xl font-bold text-white font-technical">$499</span>
-                    <span class="text-on-surface-variant">/ day</span>
-                </div>
-                <ul class="space-y-4 mb-8">
-                    <li class="flex items-center gap-3 text-on-surface-variant"><span
-                            class="material-symbols-outlined text-primary-container">check</span> 250km Included</li>
-                    <li class="flex items-center gap-3 text-on-surface-variant"><span
-                            class="material-symbols-outlined text-primary-container">check</span> Standard Insurance
-                    </li>
-                    <li class="flex items-center gap-3 text-on-surface-variant"><span
-                            class="material-symbols-outlined text-primary-container">check</span> 24/7 Support</li>
+
+        <nav class="mobile-nav" id="mobile-nav" aria-label="Main" hidden>
+            <div class="container">
+                <ul class="mobile-nav__list" role="list">
+                    <li><a class="mobile-nav__link" href="#fleet">Fleet</a></li>
+                    <li><a class="mobile-nav__link" href="#how-it-works">How it works</a></li>
+                    <li><a class="mobile-nav__link" href="#membership">Membership</a></li>
+                    <li><a class="mobile-nav__link" href="#reviews">Reviews</a></li>
+                    <li><a class="mobile-nav__link" href="#contact">Contact</a></li>
                 </ul>
-                <button
-                    class="w-full py-3 border border-outline-variant rounded-lg text-white font-bold font-manrope hover:border-white transition-all">Get
-                    Started</button>
-            </div>
-            <!-- Weekly -->
-            <div
-                class="glass-card p-10 rounded-xl border-2 border-primary-container transform scale-105 relative bg-gradient-to-br from-primary-container/5 to-transparent">
-                <div
-                    class="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-primary-container text-black px-4 py-1 rounded-full font-label-caps text-[10px]">
-                    BEST VALUE</div>
-                <h4 class="font-label-caps text-label-caps text-primary-container mb-4 uppercase">Elite Weekly</h4>
-                <div class="mb-8">
-                    <span class="text-5xl font-bold text-white font-technical">$2,999</span>
-                    <span class="text-on-surface-variant">/ week</span>
+                <div class="mobile-nav__footer">
+                    <a class="btn btn--primary btn--block" href="#book" data-goto-booking>Book a car</a>
+                    <a class="btn btn--secondary btn--block" href="tel:+97145551234">
+                        <svg class="icon icon--sm" aria-hidden="true"><use href="#i-phone" /></svg>
+                        Call +971 4 555 1234
+                    </a>
                 </div>
-                <ul class="space-y-4 mb-8">
-                    <li class="flex items-center gap-3 text-white font-bold"><span
-                            class="material-symbols-outlined text-primary-container">check</span> 1500km Included</li>
-                    <li class="flex items-center gap-3 text-white"><span
-                            class="material-symbols-outlined text-primary-container">check</span> Premium Insurance</li>
-                    <li class="flex items-center gap-3 text-white"><span
-                            class="material-symbols-outlined text-primary-container">check</span> Free Delivery</li>
-                    <li class="flex items-center gap-3 text-white"><span
-                            class="material-symbols-outlined text-primary-container">check</span> 1x Vehicle Swap</li>
-                </ul>
-                <button
-                    class="w-full py-4 bg-primary-container text-black rounded-lg font-bold font-manrope hover:brightness-110 transition-all shadow-xl">Join
-                    Elite</button>
             </div>
-            <!-- Monthly -->
-            <div class="glass-card p-8 rounded-xl border border-white/5 h-fit">
-                <h4 class="font-label-caps text-label-caps text-on-surface-variant mb-4 uppercase">Corporate Monthly
-                </h4>
-                <div class="mb-8">
-                    <span class="text-4xl font-bold text-white font-technical">$9,999</span>
-                    <span class="text-on-surface-variant">/ month</span>
+        </nav>
+    </header>
+
+    <main id="main" tabindex="-1">
+        <!-- Hero + booking -->
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero__media">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCt8tC5id5OJQUSHTtqNHf9D8ZYLuyjR90usVNuoW-YaNii9bYq_ha2BevcCQKwlU9MYbaln2MS_gTlzGkLxch0fM-ovQZetzat-VZFLSU_wflCQZJVCHqPBT0aLHzZJ4KCQ74BYmXySdk-KDv4pIo3Ud0ipkz7SDBOlZuze2xiU88sEZeeTLFsUqRFcuSnoUrLgs-pZb2g-xKw4209pf0BYKsJWuj3BiE-U7f2-CCGIb4fWoeAqPPXW_6_wjMqx848wmaN5TSnffY"
+                    alt="" width="1600" height="900" fetchpriority="high" />
+            </div>
+
+            <div class="container">
+                <div class="hero__content on-dark">
+                    <h1 class="hero__title" id="hero-title">Rent premium cars in seconds</h1>
+                    <p class="hero__lead">Experience unparalleled luxury and speed. Book your elite ride in under 60
+                        seconds.</p>
+                    <ul class="hero__proof" role="list">
+                        <li><svg class="icon icon--sm" aria-hidden="true"><use href="#i-map-pin" /></svg>Across the UAE</li>
+                        <li><svg class="icon icon--sm" aria-hidden="true"><use href="#i-clock" /></svg>Book in under 60 seconds</li>
+                        <li><svg class="icon icon--sm" aria-hidden="true"><use href="#i-headset" /></svg>24/7 support</li>
+                        <li><svg class="icon icon--sm" aria-hidden="true"><use href="#i-truck" /></svg>White-glove delivery</li>
+                    </ul>
                 </div>
-                <ul class="space-y-4 mb-8">
-                    <li class="flex items-center gap-3 text-on-surface-variant"><span
-                            class="material-symbols-outlined text-primary-container">check</span> Unlimited km</li>
-                    <li class="flex items-center gap-3 text-on-surface-variant"><span
-                            class="material-symbols-outlined text-primary-container">check</span> Full Suite Insurance
+
+                <form class="booking" id="book" aria-labelledby="booking-title" novalidate data-booking-form>
+                    <div class="booking__head">
+                        <h2 class="booking__title" id="booking-title">Find your car</h2>
+                        <p class="booking__hint">All fields required unless marked optional</p>
+                    </div>
+
+                    <div class="booking__grid">
+                        <div class="field">
+                            <label class="field__label" for="pickup-location">Pick-up location</label>
+                            <div class="field__control">
+                                <svg class="icon field__icon" aria-hidden="true"><use href="#i-map-pin" /></svg>
+                                <input class="input" id="pickup-location" name="pickupLocation" type="text"
+                                    placeholder="e.g. Dubai Marina" autocomplete="street-address" required
+                                    aria-describedby="pickup-location-error" />
+                            </div>
+                            <p class="field__error" id="pickup-location-error" hidden></p>
+                        </div>
+
+                        <button class="booking__swap" type="button" data-swap>
+                            <svg class="icon icon--sm icon--horizontal" aria-hidden="true"><use href="#i-arrow-left-right" /></svg>
+                            <svg class="icon icon--sm icon--vertical" aria-hidden="true"><use href="#i-arrow-up-down" /></svg>
+                            <span class="visually-hidden">Swap pick-up and drop-off locations</span>
+                        </button>
+
+                        <div class="field">
+                            <label class="field__label" for="dropoff-location">Drop-off location
+                                <span class="field__optional">(optional)</span></label>
+                            <div class="field__control">
+                                <svg class="icon field__icon" aria-hidden="true"><use href="#i-flag" /></svg>
+                                <input class="input" id="dropoff-location" name="dropoffLocation" type="text"
+                                    placeholder="Same as pick-up" autocomplete="off" />
+                            </div>
+                        </div>
+
+                        <div class="field field--date-pickup">
+                            <label class="field__label" for="pickup-at">Pick-up date &amp; time</label>
+                            <input class="input input--plain" id="pickup-at" name="pickupAt" type="datetime-local"
+                                required step="900" aria-describedby="pickup-at-error" />
+                            <p class="field__error" id="pickup-at-error" hidden></p>
+                        </div>
+
+                        <div class="field field--date-return">
+                            <label class="field__label" for="return-at">Return date &amp; time</label>
+                            <input class="input input--plain" id="return-at" name="returnAt" type="datetime-local"
+                                required step="900" aria-describedby="return-at-error" />
+                            <p class="field__error" id="return-at-error" hidden></p>
+                        </div>
+
+                        <button class="btn btn--primary btn--lg booking__submit" type="submit">
+                            Find your car
+                            <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-right" /></svg>
+                        </button>
+                    </div>
+
+                    <p class="booking__status" role="status" data-booking-status></p>
+                </form>
+            </div>
+        </section>
+
+        <!-- Fleet -->
+        <section class="section fleet" id="fleet" aria-labelledby="fleet-title">
+            <div class="container">
+                <div class="section-head">
+                    <div class="section-head__text">
+                        <h2 class="section-title" id="fleet-title" tabindex="-1">The elite fleet</h2>
+                        <p class="section-lead">Curated performance vehicles for the discerning driver.</p>
+                    </div>
+                    <div class="filters" role="group" aria-label="Filter cars by category">
+                        <button class="chip" type="button" aria-pressed="true" data-filter="all">All <span
+                                class="chip__count" data-count="all">3</span></button>
+                        <button class="chip" type="button" aria-pressed="false" data-filter="luxury">Luxury <span
+                                class="chip__count" data-count="luxury">3</span></button>
+                        <button class="chip" type="button" aria-pressed="false" data-filter="performance">Performance
+                            <span class="chip__count" data-count="performance">2</span></button>
+                        <button class="chip" type="button" aria-pressed="false" data-filter="electric">Electric <span
+                                class="chip__count" data-count="electric">0</span></button>
+                    </div>
+                </div>
+
+                <div class="trip-bar" data-trip-bar hidden>
+                    <span class="trip-bar__item"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-map-pin" /></svg>
+                        <span data-trip-route></span></span>
+                    <span class="trip-bar__item"><svg class="icon icon--sm" aria-hidden="true"><use href="#i-calendar" /></svg>
+                        <span data-trip-dates></span></span>
+                    <span class="trip-bar__item"><strong data-trip-days></strong></span>
+                    <a class="link trip-bar__edit" href="#book" data-goto-booking>Edit trip</a>
+                </div>
+
+                <p class="fleet__meta" role="status" data-fleet-meta>Showing 3 cars</p>
+
+                <ul class="car-grid" role="list" data-car-grid>
+                    <li class="car-card" data-car data-category="luxury" data-price="499" data-name="Ferrari Roma">
+                        <div class="car-card__media">
+                            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCNigo-g45IYYDHgFVJiDE0f7NUKpwAH5ZpH8pVrOWhadwEfTU-JsrI-5J3UeezrnDMRiGrZp5uAC1Icp-bJrjLdOBlxSCvxH8txdntXr0dnM7hy_yAYpzFLh7gz-xRoh4ixyXKAmOQh65bL7LiupvFC3pI2yQQ5Q114RuhjW2WsPy4_0sEROL8gTE64q5tgMOUqvUe6hxv7skgdPGEEQohZuz8hjBEyE1w6oFsx7SIr583hTzPct5sBH7nbWaM2v8NVcvcH6Wa_Is"
+                                alt="Red Ferrari Roma, side profile in a showroom" width="800" height="500"
+                                loading="lazy" decoding="async" />
+                            <span class="badge">In stock</span>
+                        </div>
+                        <div class="car-card__body">
+                            <div class="car-card__head">
+                                <div>
+                                    <h3 class="car-card__name">Ferrari Roma</h3>
+                                    <p class="car-card__tagline">V8 Turbo Performance</p>
+                                </div>
+                                <p class="price"><span class="price__amount">$499</span><span
+                                        class="price__unit">per day</span></p>
+                            </div>
+                            <dl class="specs">
+                                <div class="specs__item"><dt>Seats</dt><dd>2</dd></div>
+                                <div class="specs__item"><dt>Gearbox</dt><dd>Automatic</dd></div>
+                                <div class="specs__item"><dt>Top speed</dt><dd>320 km/h</dd></div>
+                            </dl>
+                            <p class="car-card__total" data-car-total hidden></p>
+                            <button class="btn btn--secondary btn--block car-card__action" type="button"
+                                data-select-car>Select vehicle<span class="visually-hidden">: Ferrari Roma</span></button>
+                        </div>
                     </li>
-                    <li class="flex items-center gap-3 text-on-surface-variant"><span
-                            class="material-symbols-outlined text-primary-container">check</span> Personal Concierge
+
+                    <li class="car-card" data-car data-category="luxury performance" data-price="389"
+                        data-name="Porsche 911">
+                        <div class="car-card__media">
+                            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdxs9qRcBjxzOcUDkq0hJbjTv7vRbVKFiW5zIzciAkSmjITCbd53V2lpMKXgFV-j2jkrcWNlUZjyh-2VxlXGU_wv0mCTTwWKjkJa_xPR40bnFlk9SYCYCvW8oAEtIVuXftszYxomT64hjJfWBuo1fhu8zbWKM3Wl4bHiZyYGM2W4XSnK9nTk1an_zoxIn8Wfom0Oa0pOhKqSLJAxq_mub22AeBZIF5cs4N7gm1XjgUsrKQNoLE5I-WgqKJFqJqpffFLyNpThAL098"
+                                alt="Silver Porsche 911 on a highway at night" width="800" height="500"
+                                loading="lazy" decoding="async" />
+                            <span class="badge">Best seller</span>
+                        </div>
+                        <div class="car-card__body">
+                            <div class="car-card__head">
+                                <div>
+                                    <h3 class="car-card__name">Porsche 911</h3>
+                                    <p class="car-card__tagline">Precision Engineering</p>
+                                </div>
+                                <p class="price"><span class="price__amount">$389</span><span
+                                        class="price__unit">per day</span></p>
+                            </div>
+                            <dl class="specs">
+                                <div class="specs__item"><dt>Seats</dt><dd>2+2</dd></div>
+                                <div class="specs__item"><dt>Gearbox</dt><dd>PDK</dd></div>
+                                <div class="specs__item"><dt>Power</dt><dd>450 hp</dd></div>
+                            </dl>
+                            <p class="car-card__total" data-car-total hidden></p>
+                            <button class="btn btn--secondary btn--block car-card__action" type="button"
+                                data-select-car>Select vehicle<span class="visually-hidden">: Porsche 911</span></button>
+                        </div>
+                    </li>
+
+                    <li class="car-card" data-car data-category="luxury performance" data-price="750"
+                        data-name="Lamborghini Huracán STO">
+                        <div class="car-card__media">
+                            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCal72oQmjAFBcOqq3Sq51fzJ0TT37GbsVEZa4BwxoYP1goCJRgcwqbNqgYW7ma2EHslwzql1Dq1dmNpomwGscqRMj2yrouKGwAYJsDkrfIoJg9LzXJCO5CCiZSPoP22TDO087VTKBYfc0UXZF9Gs1cHK6k4wf5VSm2O7JU6hAr7n84JePgwKnbYcHh-iSGX2NkQbY0na3fOORhO0oV45Z93hJc4_vIMY5ynLIihGLz2dMHwfnvJ4_7WlmqRpScFeIWQRwQ1wmHPXg"
+                                alt="White Lamborghini Huracán STO on a mountain road" width="800" height="500"
+                                loading="lazy" decoding="async" />
+                            <span class="badge badge--accent">Evo model</span>
+                        </div>
+                        <div class="car-card__body">
+                            <div class="car-card__head">
+                                <div>
+                                    <h3 class="car-card__name">Lamborghini Huracán STO</h3>
+                                    <p class="car-card__tagline">Pure V10 Soul</p>
+                                </div>
+                                <p class="price"><span class="price__amount">$750</span><span
+                                        class="price__unit">per day</span></p>
+                            </div>
+                            <dl class="specs">
+                                <div class="specs__item"><dt>Seats</dt><dd>2</dd></div>
+                                <div class="specs__item"><dt>Gearbox</dt><dd>Automatic</dd></div>
+                                <div class="specs__item"><dt>0–100 km/h</dt><dd>3.0 s</dd></div>
+                            </dl>
+                            <p class="car-card__total" data-car-total hidden></p>
+                            <button class="btn btn--secondary btn--block car-card__action" type="button"
+                                data-select-car>Select vehicle<span class="visually-hidden">: Lamborghini Huracán
+                                    STO</span></button>
+                        </div>
                     </li>
                 </ul>
-                <button
-                    class="w-full py-3 border border-outline-variant rounded-lg text-white font-bold font-manrope hover:border-white transition-all">Get
-                    Started</button>
-            </div>
-        </div>
-    </section>
-    <!-- Reviews Section -->
-    <section class="py-xl bg-surface-container-lowest">
-        <div class="container mx-auto px-gutter overflow-hidden">
-            <h2 class="font-h1 text-h1 text-white mb-12 text-center">Elite Feedback</h2>
-            <div class="flex gap-8 overflow-x-auto pb-8 scrollbar-hide">
-                <!-- Review 1 -->
-                <div class="min-w-[400px] glass-card p-8 rounded-xl">
-                    <div class="flex gap-1 mb-4">
-                        <span class="material-symbols-outlined text-gold"
-                            style="font-variation-settings: 'FILL' 1;">star</span>
-                        <span class="material-symbols-outlined text-gold"
-                            style="font-variation-settings: 'FILL' 1;">star</span>
-                        <span class="material-symbols-outlined text-gold"
-                            style="font-variation-settings: 'FILL' 1;">star</span>
-                        <span class="material-symbols-outlined text-gold"
-                            style="font-variation-settings: 'FILL' 1;">star</span>
-                        <span class="material-symbols-outlined text-gold"
-                            style="font-variation-settings: 'FILL' 1;">star</span>
-                    </div>
-                    <p class="text-white italic mb-8 font-body-lg">"The service was impeccable. Picked up the Porsche
-                        911 at DXB and it was brand new. DriveNow redefined luxury car rental for me."</p>
-                    <div class="flex items-center gap-4">
-                        <div
-                            class="w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center font-bold text-primary-container">
-                            JS</div>
-                        <div>
-                            <p class="font-bold text-white">James Sterling</p>
-                            <p class="text-xs text-on-surface-variant">CEO, TechVanguard</p>
-                        </div>
-                    </div>
-                </div>
-                <!-- Review 2 -->
-                <div class="min-w-[400px] glass-card p-8 rounded-xl">
-                    <div class="flex gap-1 mb-4">
-                        <span class="material-symbols-outlined text-gold"
-                            style="font-variation-settings: 'FILL' 1;">star</span>
-                        <span class="material-symbols-outlined text-gold"
-                            style="font-variation-settings: 'FILL' 1;">star</span>
-                        <span class="material-symbols-outlined text-gold"
-                            style="font-variation-settings: 'FILL' 1;">star</span>
-                        <span class="material-symbols-outlined text-gold"
-                            style="font-variation-settings: 'FILL' 1;">star</span>
-                        <span class="material-symbols-outlined text-gold"
-                            style="font-variation-settings: 'FILL' 1;">star</span>
-                    </div>
-                    <p class="text-white italic mb-8 font-body-lg">"Renting the Lamborghini for the weekend was the
-                        highlight of our trip to Dubai. The 60-second booking claim is real!"</p>
-                    <div class="flex items-center gap-4">
-                        <div
-                            class="w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center font-bold text-primary-container">
-                            AL</div>
-                        <div>
-                            <p class="font-bold text-white">Amara Ling</p>
-                            <p class="text-xs text-on-surface-variant">Luxury Lifestyle Influencer</p>
-                        </div>
-                    </div>
-                </div>
-                <!-- Review 3 -->
-                <div class="min-w-[400px] glass-card p-8 rounded-xl">
-                    <div class="flex gap-1 mb-4">
-                        <span class="material-symbols-outlined text-gold"
-                            style="font-variation-settings: 'FILL' 1;">star</span>
-                        <span class="material-symbols-outlined text-gold"
-                            style="font-variation-settings: 'FILL' 1;">star</span>
-                        <span class="material-symbols-outlined text-gold"
-                            style="font-variation-settings: 'FILL' 1;">star</span>
-                        <span class="material-symbols-outlined text-gold"
-                            style="font-variation-settings: 'FILL' 1;">star</span>
-                        <span class="material-symbols-outlined text-gold"
-                            style="font-variation-settings: 'FILL' 1;">star</span>
-                    </div>
-                    <p class="text-white italic mb-8 font-body-lg">"Best fleet in the UAE. Period. The cars are
-                        maintained to industrial standards. Truly a premium experience from start to finish."</p>
-                    <div class="flex items-center gap-4">
-                        <div
-                            class="w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center font-bold text-primary-container">
-                            MK</div>
-                        <div>
-                            <p class="font-bold text-white">Mohammed Khalid</p>
-                            <p class="text-xs text-on-surface-variant">Real Estate Investor</p>
-                        </div>
-                    </div>
+
+                <div class="empty-state" data-empty-state hidden>
+                    <span class="empty-state__icon" aria-hidden="true"><svg class="icon"><use href="#i-car" /></svg></span>
+                    <p class="empty-state__title">No <span data-empty-category>electric</span> cars available right now</p>
+                    <p>Browse the full collection, or call us to ask about upcoming availability.</p>
+                    <button class="btn btn--secondary" type="button" data-filter="all">Show all cars</button>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
+
+        <!-- How it works -->
+        <section class="section section--subtle" id="how-it-works" aria-labelledby="how-title">
+            <div class="container">
+                <div class="section-head">
+                    <div class="section-head__text">
+                        <h2 class="section-title" id="how-title">How DriveNow works</h2>
+                    </div>
+                </div>
+                <ol class="steps" role="list">
+                    <li class="step">
+                        <div class="step__head">
+                            <span class="step__num" aria-hidden="true">1</span>
+                            <h3 class="step__title">Search car</h3>
+                        </div>
+                        <p>Browse our curated collection of elite performance vehicles.</p>
+                    </li>
+                    <li class="step">
+                        <div class="step__head">
+                            <span class="step__num" aria-hidden="true">2</span>
+                            <h3 class="step__title">Book instantly</h3>
+                        </div>
+                        <p>Secure your reservation in seconds with our streamlined digital process.</p>
+                    </li>
+                    <li class="step">
+                        <div class="step__head">
+                            <span class="step__num" aria-hidden="true">3</span>
+                            <h3 class="step__title">Drive &amp; enjoy</h3>
+                        </div>
+                        <p>Experience the thrill of the open road with white-glove delivery.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- Membership -->
+        <section class="section" id="membership" aria-labelledby="membership-title">
+            <div class="container">
+                <div class="section-head">
+                    <div class="section-head__text">
+                        <h2 class="section-title" id="membership-title">Exclusive membership</h2>
+                        <p class="section-lead">Choose the tier that fuels your lifestyle.</p>
+                    </div>
+                </div>
+
+                <ul class="plans" role="list">
+                    <li class="plan">
+                        <div class="plan__head">
+                            <h3 class="plan__name">Daily Access</h3>
+                        </div>
+                        <p class="plan__price"><span class="plan__amount">$499</span><span
+                                class="plan__period">per day</span></p>
+                        <ul class="plan__features" role="list">
+                            <li><svg class="icon icon--sm" aria-hidden="true"><use href="#i-check" /></svg>250 km included</li>
+                            <li><svg class="icon icon--sm" aria-hidden="true"><use href="#i-check" /></svg>Standard insurance</li>
+                            <li><svg class="icon icon--sm" aria-hidden="true"><use href="#i-check" /></svg>24/7 support</li>
+                        </ul>
+                        <a class="btn btn--secondary btn--block" href="#book" data-goto-booking>Get started<span
+                                class="visually-hidden"> with Daily Access</span></a>
+                    </li>
+
+                    <li class="plan plan--featured on-dark">
+                        <div class="plan__head">
+                            <h3 class="plan__name">Elite Weekly</h3>
+                            <span class="badge badge--accent">Best value</span>
+                        </div>
+                        <p class="plan__price"><span class="plan__amount">$2,999</span><span
+                                class="plan__period">per week</span></p>
+                        <ul class="plan__features" role="list">
+                            <li><svg class="icon icon--sm" aria-hidden="true"><use href="#i-check" /></svg>1,500 km included</li>
+                            <li><svg class="icon icon--sm" aria-hidden="true"><use href="#i-check" /></svg>Premium insurance</li>
+                            <li><svg class="icon icon--sm" aria-hidden="true"><use href="#i-check" /></svg>Free delivery</li>
+                            <li><svg class="icon icon--sm" aria-hidden="true"><use href="#i-check" /></svg>1× vehicle swap</li>
+                        </ul>
+                        <a class="btn btn--primary btn--block" href="#book" data-goto-booking>Join Elite<span
+                                class="visually-hidden"> Weekly</span></a>
+                    </li>
+
+                    <li class="plan">
+                        <div class="plan__head">
+                            <h3 class="plan__name">Corporate Monthly</h3>
+                        </div>
+                        <p class="plan__price"><span class="plan__amount">$9,999</span><span
+                                class="plan__period">per month</span></p>
+                        <ul class="plan__features" role="list">
+                            <li><svg class="icon icon--sm" aria-hidden="true"><use href="#i-check" /></svg>Unlimited km</li>
+                            <li><svg class="icon icon--sm" aria-hidden="true"><use href="#i-check" /></svg>Full-suite insurance</li>
+                            <li><svg class="icon icon--sm" aria-hidden="true"><use href="#i-check" /></svg>Personal concierge</li>
+                        </ul>
+                        <a class="btn btn--secondary btn--block" href="#book" data-goto-booking>Get started<span
+                                class="visually-hidden"> with Corporate Monthly</span></a>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Reviews -->
+        <section class="section section--subtle" id="reviews" aria-labelledby="reviews-title">
+            <div class="container">
+                <div class="section-head">
+                    <div class="section-head__text">
+                        <h2 class="section-title" id="reviews-title">Elite feedback</h2>
+                    </div>
+                </div>
+
+                <ul class="reviews" role="list">
+                    <li>
+                        <figure class="review">
+                            <div class="stars" role="img" aria-label="Rated 5 out of 5">
+                                <svg class="icon"><use href="#i-star" /></svg><svg class="icon"><use href="#i-star" /></svg><svg class="icon"><use href="#i-star" /></svg><svg class="icon"><use href="#i-star" /></svg><svg class="icon"><use href="#i-star" /></svg>
+                            </div>
+                            <blockquote>
+                                <p>The service was impeccable. Picked up the Porsche 911 at DXB and it was brand new.
+                                    DriveNow redefined luxury car rental for me.</p>
+                            </blockquote>
+                            <figcaption class="review__author">
+                                <span class="avatar" aria-hidden="true">JS</span>
+                                <span>
+                                    <cite class="review__name">James Sterling</cite>
+                                    <span class="review__role" style="display:block">CEO, TechVanguard</span>
+                                </span>
+                            </figcaption>
+                        </figure>
+                    </li>
+                    <li>
+                        <figure class="review">
+                            <div class="stars" role="img" aria-label="Rated 5 out of 5">
+                                <svg class="icon"><use href="#i-star" /></svg><svg class="icon"><use href="#i-star" /></svg><svg class="icon"><use href="#i-star" /></svg><svg class="icon"><use href="#i-star" /></svg><svg class="icon"><use href="#i-star" /></svg>
+                            </div>
+                            <blockquote>
+                                <p>Renting the Lamborghini for the weekend was the highlight of our trip to Dubai. The
+                                    60-second booking claim is real!</p>
+                            </blockquote>
+                            <figcaption class="review__author">
+                                <span class="avatar" aria-hidden="true">AL</span>
+                                <span>
+                                    <cite class="review__name">Amara Ling</cite>
+                                    <span class="review__role" style="display:block">Luxury Lifestyle Influencer</span>
+                                </span>
+                            </figcaption>
+                        </figure>
+                    </li>
+                    <li>
+                        <figure class="review">
+                            <div class="stars" role="img" aria-label="Rated 5 out of 5">
+                                <svg class="icon"><use href="#i-star" /></svg><svg class="icon"><use href="#i-star" /></svg><svg class="icon"><use href="#i-star" /></svg><svg class="icon"><use href="#i-star" /></svg><svg class="icon"><use href="#i-star" /></svg>
+                            </div>
+                            <blockquote>
+                                <p>Best fleet in the UAE. Period. The cars are maintained to industrial standards. Truly
+                                    a premium experience from start to finish.</p>
+                            </blockquote>
+                            <figcaption class="review__author">
+                                <span class="avatar" aria-hidden="true">MK</span>
+                                <span>
+                                    <cite class="review__name">Mohammed Khalid</cite>
+                                    <span class="review__role" style="display:block">Real Estate Investor</span>
+                                </span>
+                            </figcaption>
+                        </figure>
+                    </li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
     <!-- Footer -->
-    <footer
-        class="bg-[#1A1A1A] w-full py-12 px-8 flex flex-col md:flex-row justify-between items-center max-w-7xl mx-auto border-t border-white/5">
-        <div class="mb-8 md:mb-0">
-            <h5 class="text-xl font-bold text-[#D4AF37] mb-2">DriveNow</h5>
-            <p class="font-manrope text-xs text-white/60 max-w-xs mb-4">Elite Automotive services across the United Arab
-                Emirates. Luxury, performance, and efficiency at your fingertips.</p>
-            <div class="flex gap-4">
-                <span
-                    class="material-symbols-outlined text-white/40 hover:text-white cursor-pointer transition-colors">language</span>
-                <span
-                    class="material-symbols-outlined text-white/40 hover:text-white cursor-pointer transition-colors">public</span>
-                <span
-                    class="material-symbols-outlined text-white/40 hover:text-white cursor-pointer transition-colors">share</span>
+    <footer class="site-footer on-dark" id="contact">
+        <div class="container">
+            <div class="site-footer__grid">
+                <div class="site-footer__about">
+                    <a class="brand" href="#top">
+                        <span class="brand__mark" aria-hidden="true"><svg class="icon"><use href="#i-car" /></svg></span>
+                        DriveNow
+                    </a>
+                    <p>Elite automotive services across the United Arab Emirates. Luxury, performance, and efficiency at
+                        your fingertips.</p>
+                </div>
+
+                <nav aria-label="Footer">
+                    <h2 class="site-footer__heading">Explore</h2>
+                    <ul class="site-footer__list" role="list">
+                        <li><a href="#fleet">Fleet guide</a></li>
+                        <li><a href="#how-it-works">How it works</a></li>
+                        <li><a href="#membership">Membership</a></li>
+                        <li><a href="#reviews">Reviews</a></li>
+                    </ul>
+                </nav>
+
+                <div>
+                    <h2 class="site-footer__heading">Contact us</h2>
+                    <div class="site-footer__list">
+                        <address>
+                            <span class="site-footer__contact-line">
+                                <svg class="icon icon--sm" aria-hidden="true"><use href="#i-map-pin" /></svg>
+                                <span>Dubai Marina Plaza, Floor 14<br />Dubai, UAE</span>
+                            </span>
+                            <a href="tel:+97145551234">
+                                <svg class="icon icon--sm" aria-hidden="true"><use href="#i-phone" /></svg>
+                                +971 (0) 4 555 1234
+                            </a>
+                        </address>
+                    </div>
+                </div>
             </div>
-        </div>
-        <div class="flex flex-col md:flex-row gap-12 text-center md:text-left">
-            <div class="flex flex-col gap-2">
-                <h6 class="font-label-caps text-white text-xs mb-2">COMPANY</h6>
-                <a class="font-manrope text-xs text-white/40 hover:text-[#D4AF37] transition-colors" href="#">Privacy
-                    Policy</a>
-                <a class="font-manrope text-xs text-white/40 hover:text-[#D4AF37] transition-colors" href="#">Terms of
-                    Service</a>
-                <a class="font-manrope text-xs text-white/40 hover:text-[#D4AF37] transition-colors" href="#">Fleet
-                    Guide</a>
-                <a class="font-manrope text-xs text-white/40 hover:text-[#D4AF37] transition-colors" href="#">Contact
-                    Us</a>
+
+            <div class="site-footer__bottom">
+                <p>© <span data-year>2026</span> DriveNow Elite Automotive. All rights reserved.</p>
+                <p>Precision performance experience</p>
             </div>
-            <div class="flex flex-col gap-2">
-                <h6 class="font-label-caps text-white text-xs mb-2">LOCATION</h6>
-                <p class="font-manrope text-xs text-white/40">Dubai Marina Plaza, Floor 14</p>
-                <p class="font-manrope text-xs text-white/40">Dubai, UAE</p>
-                <p class="font-manrope text-xs text-white/40">+971 (0) 4 555 1234</p>
-            </div>
-        </div>
-        <div
-            class="mt-12 md:mt-0 text-center md:text-right border-t md:border-t-0 border-white/5 pt-8 md:pt-0 w-full md:w-auto">
-            <p class="font-manrope text-xs text-white/60">© 2024 DriveNow Elite Automotive. All rights reserved.</p>
-            <p class="font-manrope text-[10px] text-white/20 mt-1 uppercase tracking-widest">Precision Performance
-                Experience</p>
         </div>
     </footer>
+
+    <!-- Rental review dialog -->
+    <dialog class="dialog" id="car-dialog" aria-labelledby="dialog-title" data-car-dialog>
+        <div class="dialog__media" data-dialog-media></div>
+        <button class="btn btn--icon btn--sm dialog__close" type="button" data-dialog-close>
+            <svg class="icon" aria-hidden="true"><use href="#i-x" /></svg>
+            <span class="visually-hidden">Close</span>
+        </button>
+        <div class="dialog__body">
+            <p class="dialog__eyebrow">Review your rental</p>
+            <h2 class="dialog__title" id="dialog-title" data-dialog-name></h2>
+
+            <dl class="summary">
+                <div class="summary__row"><dt>Daily rate</dt><dd data-dialog-rate></dd></div>
+                <div class="summary__row" data-trip-only><dt>Pick-up</dt><dd data-dialog-pickup></dd></div>
+                <div class="summary__row" data-trip-only><dt>Return</dt><dd data-dialog-return></dd></div>
+                <div class="summary__row" data-trip-only><dt>Duration</dt><dd data-dialog-days></dd></div>
+                <div class="summary__row summary__row--total" data-trip-only><dt>Estimated total</dt><dd
+                        data-dialog-total></dd></div>
+            </dl>
+
+            <p class="dialog__note" data-trip-only>Estimate based on the daily rate. Call us to confirm availability
+                and reserve this car.</p>
+            <p class="dialog__note" data-no-trip-only>Add your pick-up and return details to see the total for this
+                car.</p>
+
+            <div class="dialog__actions">
+                <button class="btn btn--secondary" type="button" data-trip-only data-dialog-edit>Edit trip</button>
+                <a class="btn btn--primary" href="tel:+97145551234" data-trip-only>
+                    <svg class="icon icon--sm" aria-hidden="true"><use href="#i-phone" /></svg>
+                    Call to reserve
+                </a>
+                <button class="btn btn--secondary" type="button" data-no-trip-only data-dialog-close>Cancel</button>
+                <button class="btn btn--primary" type="button" data-no-trip-only data-dialog-add-trip>Add trip
+                    details</button>
+            </div>
+        </div>
+    </dialog>
 </body>
 
 </html>
