@@ -313,8 +313,8 @@
         let dialogImg = $('img', media);
         if (!dialogImg) {
             dialogImg = document.createElement('img');
-            dialogImg.width = 800;
-            dialogImg.height = 350;
+            dialogImg.width = 512;
+            dialogImg.height = 512;
             media.append(dialogImg);
         }
         dialogImg.src = img.currentSrc || img.src;
